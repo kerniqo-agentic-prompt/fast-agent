@@ -48,10 +48,11 @@ Simple model selection makes testing Model <-> MCP Server interaction painless. 
 Start by installing the [uv package manager](https://docs.astral.sh/uv/) for Python. Then:
 
 ```bash
+install fast-agent via pip install -e .
 uv pip install fast-agent-mcp          # install fast-agent!
 fast-agent go                          # start an interactive session
 fast-agent go --url https://hf.co/mcp  # with a remote MCP
-fast-agent go --model=generic.qwen2.5  # use ollama qwen 2.5
+fast-agent go --model=generic.qwen2.5  # use ollama qwen 2.5(If you're using Ollama generic.model name must be used. 
 fast-agent setup                       # create an example agent and config files
 uv run agent.py                        # run your first agent
 uv run agent.py --model=o3-mini.low    # specify a model
